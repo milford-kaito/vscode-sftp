@@ -1,5 +1,5 @@
 {
-  "name": "sftp",
+  "name": "milsftp",
   "displayName": "SFTP (Milford)",
   "description": "SFTP/FTP sync — maintained fork of Natizyskunk/vscode-sftp with updated dependencies for current VS Code",
   "version": "1.17.0",
