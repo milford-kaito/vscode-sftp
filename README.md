@@ -1,10 +1,10 @@
-# sftp sync extension for VS Code
+# sftp sync extension for VS Code (Milford fork)
 
-Maintained and updated version by [@Natizyskunk](https://github.com/Natizyskunk/) 😀 <br>
-(Forked from the no longer maintained [liximomo's SFTP plugin](https://github.com/liximomo/vscode-sftp.git))
+Maintained fork by [Milford](https://github.com/milford-kaito/vscode-sftp). Based on [Natizyskunk's SFTP fork](https://github.com/Natizyskunk/vscode-sftp) v1.16.3, itself forked from the original [liximomo's SFTP plugin](https://github.com/liximomo/vscode-sftp.git).
 
-- VS Code marketplace : https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp <br>
-- VSIX release : https://github.com/Natizyskunk/vscode-sftp/releases/
+This fork updates the bundled dependencies (notably `ssh2`) so the extension keeps working on current VS Code (fixes the `isDate is not a function` error on VS Code 1.123+). Behaviour, commands, settings and the `.vscode/sftp.json` format are unchanged from v1.16.3.
+
+- VSIX release : https://github.com/milford-kaito/vscode-sftp/releases/
 
 ---
 
